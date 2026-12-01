@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerCompass | AI Career Guidance</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">✦</div><div><h1>CareerCompass</h1><p>Find your next step</p></div></div>
+    <div class="side-card"><span class="side-label">YOUR CAREER JOURNEY</span><h2>Discover what fits you.</h2><p>Explore possible career paths based on your interests and skills.</p></div>
+    <div class="side-bottom"><div class="status-dot"></div><span>Career assistant ready</span></div>
+  </aside>
+  <section class="chat-panel">
+    <header class="topbar"><div class="bot-avatar">✦</div><div><h2>Career Guidance Assistant</h2><p><span class="online-dot"></span> Online · Career recommendation engine</p></div><button class="clear-btn" id="clearBtn">Reset</button></header>
+    <div class="chat-content" id="chatContent">
+      <div class="welcome"><div class="welcome-mark">✦</div><h2>Build a future that fits you.</h2><p>Tell me what you enjoy, what you’re good at, or what you’re studying. We’ll explore possible paths together.</p>
+        <div class="suggestions">
+          <button class="suggestion">I like Python and problem-solving</button>
+          <button class="suggestion">I enjoy maths and statistics</button>
+          <button class="suggestion">I am interested in natural language processing</button>
+          <button class="suggestion">I want to become a cybersecurity analyst</button>
+        </div>
+      </div>
+    </div>
+    <button class="scroll-latest" id="scrollLatest" type="button" aria-label="Scroll to latest message" title="Scroll to latest message">↓ Latest message</button>
+    <form class="composer" id="chatForm"><input id="messageInput" type="text" maxlength="1000" placeholder="Tell me about your interests or skills..." autocomplete="off" required><button type="submit" id="sendBtn" aria-label="Send message">➤</button></form>
+    <p class="disclaimer">Suggestions are for exploration only. Your interests, experience, and local opportunities also matter.</p>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body></html>
